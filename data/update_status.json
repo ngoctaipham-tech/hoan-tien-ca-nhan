@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-01T18:39:39+07:00",
+ "updated_at": "2026-12-03T01:06:19+07:00",
  "runner": "github-actions",
  "banks": {
   "vpbank": {
@@ -8,18 +8,18 @@
    "raw": 138,
    "count": 20,
    "message": "",
-   "last_success": "2026-12-01T18:39:39+07:00",
-   "seconds": 7.5,
+   "last_success": "2026-12-03T01:06:19+07:00",
+   "seconds": 6.2,
    "via": "http"
   },
   "techcombank": {
    "bank": "Techcombank",
    "status": "ok",
-   "raw": 109,
+   "raw": 112,
    "count": 34,
    "message": "",
-   "last_success": "2026-12-01T18:39:39+07:00",
-   "seconds": 0.6,
+   "last_success": "2026-12-03T01:06:19+07:00",
+   "seconds": 1.0,
    "via": "http"
   },
   "tpbank": {
@@ -28,8 +28,8 @@
    "raw": 180,
    "count": 11,
    "message": "",
-   "last_success": "2026-12-01T18:39:39+07:00",
-   "seconds": 10.2,
+   "last_success": "2026-12-03T01:06:19+07:00",
+   "seconds": 1.8,
    "via": "http"
   },
   "mbbank": {
@@ -39,17 +39,17 @@
    "message": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/uu-dai\nCall log:\n  - navigating to \"https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/uu-dai\", waiting until \"domcontentloaded\"\n",
    "kept_old": 4,
    "last_success": "2026-11-27T11:53:41+07:00",
-   "seconds": 1.6,
+   "seconds": 4.7,
    "via": "browser"
   },
   "vib": {
    "bank": "VIB",
    "status": "ok",
-   "raw": 39,
+   "raw": 40,
    "count": 18,
    "message": "",
-   "last_success": "2026-12-01T18:39:39+07:00",
-   "seconds": 12.1,
+   "last_success": "2026-12-03T01:06:19+07:00",
+   "seconds": 12.2,
    "via": "browser"
   },
   "vikki": {
@@ -58,8 +58,8 @@
    "raw": 6,
    "count": 5,
    "message": "",
-   "last_success": "2026-12-01T18:39:39+07:00",
-   "seconds": 8.2,
+   "last_success": "2026-12-03T01:06:19+07:00",
+   "seconds": 6.4,
    "via": "http"
   },
   "hdbank": {
@@ -68,18 +68,18 @@
    "raw": 10,
    "count": 8,
    "message": "",
-   "last_success": "2026-12-01T18:39:39+07:00",
-   "seconds": 61.7,
+   "last_success": "2026-12-03T01:06:19+07:00",
+   "seconds": 61.1,
    "via": "browser"
   },
   "vietinbank": {
    "bank": "VietinBank",
-   "status": "error",
-   "count": 2,
-   "message": "BankError: không thấy ưu đãi trên trang VietinBank",
-   "kept_old": 2,
-   "last_success": "2026-11-21T10:35:33+07:00",
-   "seconds": 27.1,
+   "status": "ok",
+   "raw": 9,
+   "count": 1,
+   "message": "",
+   "last_success": "2026-12-03T01:06:19+07:00",
+   "seconds": 64.8,
    "via": "browser"
   }
  }
