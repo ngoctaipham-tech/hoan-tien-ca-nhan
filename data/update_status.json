@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-03T01:06:19+07:00",
+ "updated_at": "2026-12-04T05:11:34+07:00",
  "runner": "github-actions",
  "banks": {
   "vpbank": {
@@ -8,7 +8,7 @@
    "raw": 138,
    "count": 20,
    "message": "",
-   "last_success": "2026-12-03T01:06:19+07:00",
+   "last_success": "2026-12-04T05:11:34+07:00",
    "seconds": 6.2,
    "via": "http"
   },
@@ -18,8 +18,8 @@
    "raw": 112,
    "count": 34,
    "message": "",
-   "last_success": "2026-12-03T01:06:19+07:00",
-   "seconds": 1.0,
+   "last_success": "2026-12-04T05:11:34+07:00",
+   "seconds": 1.1,
    "via": "http"
   },
   "tpbank": {
@@ -28,8 +28,8 @@
    "raw": 180,
    "count": 11,
    "message": "",
-   "last_success": "2026-12-03T01:06:19+07:00",
-   "seconds": 1.8,
+   "last_success": "2026-12-04T05:11:34+07:00",
+   "seconds": 2.3,
    "via": "http"
   },
   "mbbank": {
@@ -39,7 +39,7 @@
    "message": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/uu-dai\nCall log:\n  - navigating to \"https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/uu-dai\", waiting until \"domcontentloaded\"\n",
    "kept_old": 4,
    "last_success": "2026-11-27T11:53:41+07:00",
-   "seconds": 4.7,
+   "seconds": 1.6,
    "via": "browser"
   },
   "vib": {
@@ -48,8 +48,8 @@
    "raw": 40,
    "count": 18,
    "message": "",
-   "last_success": "2026-12-03T01:06:19+07:00",
-   "seconds": 12.2,
+   "last_success": "2026-12-04T05:11:34+07:00",
+   "seconds": 13.0,
    "via": "browser"
   },
   "vikki": {
@@ -58,18 +58,18 @@
    "raw": 6,
    "count": 5,
    "message": "",
-   "last_success": "2026-12-03T01:06:19+07:00",
-   "seconds": 6.4,
+   "last_success": "2026-12-04T05:11:34+07:00",
+   "seconds": 7.5,
    "via": "http"
   },
   "hdbank": {
    "bank": "HDBank",
    "status": "ok",
-   "raw": 10,
+   "raw": 11,
    "count": 8,
    "message": "",
-   "last_success": "2026-12-03T01:06:19+07:00",
-   "seconds": 61.1,
+   "last_success": "2026-12-04T05:11:34+07:00",
+   "seconds": 65.6,
    "via": "browser"
   },
   "vietinbank": {
@@ -78,8 +78,8 @@
    "raw": 9,
    "count": 1,
    "message": "",
-   "last_success": "2026-12-03T01:06:19+07:00",
-   "seconds": 64.8,
+   "last_success": "2026-12-04T05:11:34+07:00",
+   "seconds": 65.4,
    "via": "browser"
   }
  }
