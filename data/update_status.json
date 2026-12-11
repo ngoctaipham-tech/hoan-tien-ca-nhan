@@ -1,35 +1,35 @@
 {
- "updated_at": "2026-12-10T18:12:02+07:00",
+ "updated_at": "2026-12-11T18:58:34+07:00",
  "runner": "github-actions",
  "banks": {
   "vpbank": {
    "bank": "VPBank",
    "status": "ok",
-   "raw": 164,
-   "count": 20,
+   "raw": 162,
+   "count": 21,
    "message": "",
-   "last_success": "2026-12-10T18:12:02+07:00",
-   "seconds": 7.9,
+   "last_success": "2026-12-11T18:58:34+07:00",
+   "seconds": 8.9,
    "via": "http"
   },
   "techcombank": {
    "bank": "Techcombank",
    "status": "ok",
-   "raw": 112,
-   "count": 34,
+   "raw": 113,
+   "count": 35,
    "message": "",
-   "last_success": "2026-12-10T18:12:02+07:00",
-   "seconds": 0.9,
+   "last_success": "2026-12-11T18:58:34+07:00",
+   "seconds": 1.1,
    "via": "http"
   },
   "tpbank": {
    "bank": "TPBank",
-   "status": "ok",
-   "raw": 180,
+   "status": "error",
    "count": 10,
-   "message": "",
+   "message": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
+   "kept_old": 10,
    "last_success": "2026-12-10T18:12:02+07:00",
-   "seconds": 27.1,
+   "seconds": 3.6,
    "via": "http"
   },
   "mbbank": {
@@ -39,7 +39,7 @@
    "message": "Error: Page.goto: net::ERR_HTTP2_PROTOCOL_ERROR at https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/uu-dai\nCall log:\n  - navigating to \"https://www.mbbank.com.vn/ca-nhan/khach-hang-ca-nhan/uu-dai\", waiting until \"domcontentloaded\"\n",
    "kept_old": 4,
    "last_success": "2026-11-27T11:53:41+07:00",
-   "seconds": 1.9,
+   "seconds": 1.1,
    "via": "browser"
   },
   "vib": {
@@ -48,8 +48,8 @@
    "raw": 41,
    "count": 18,
    "message": "",
-   "last_success": "2026-12-10T18:12:02+07:00",
-   "seconds": 12.7,
+   "last_success": "2026-12-11T18:58:34+07:00",
+   "seconds": 12.2,
    "via": "browser"
   },
   "vikki": {
@@ -58,8 +58,8 @@
    "raw": 6,
    "count": 5,
    "message": "",
-   "last_success": "2026-12-10T18:12:02+07:00",
-   "seconds": 8.6,
+   "last_success": "2026-12-11T18:58:34+07:00",
+   "seconds": 7.3,
    "via": "http"
   },
   "hdbank": {
@@ -68,8 +68,8 @@
    "raw": 13,
    "count": 11,
    "message": "",
-   "last_success": "2026-12-10T18:12:02+07:00",
-   "seconds": 74.9,
+   "last_success": "2026-12-11T18:58:34+07:00",
+   "seconds": 76.6,
    "via": "browser"
   },
   "vietinbank": {
@@ -78,8 +78,8 @@
    "raw": 9,
    "count": 1,
    "message": "",
-   "last_success": "2026-12-10T18:12:02+07:00",
-   "seconds": 65.5,
+   "last_success": "2026-12-11T18:58:34+07:00",
+   "seconds": 64.3,
    "via": "browser"
   }
  }
