@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T10:40:07+07:00",
+ "updated_at": "2027-01-02T10:14:56+07:00",
  "count": 52,
  "promos": [
   {
@@ -16,7 +16,7 @@
    "valid_from": "2026-06-08",
    "valid_to": "2027-01-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/0-dong-phi-giao-dich-ngoai-te-khi-chi-tieu-tai-chau-a",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-62679ce2ab",
@@ -34,7 +34,7 @@
    "valid_from": "2026-11-16",
    "valid_to": "2027-01-31",
    "url": "https://www.vib.com.vn/vn/promotion/details/uu-dai-giam-gia-khi-mua-sam-tai-dien-may-cho-lon-cung-the-vib-visa",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-3b71cfce33",
@@ -52,7 +52,7 @@
    "valid_from": "2026-11-03",
    "valid_to": "2027-01-31",
    "url": "https://www.vib.com.vn/vn/promotion/details/uu-dai-giam-gia-tai-traveloka-cung-the-vib-visa",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-a470b5ac4d",
@@ -70,7 +70,7 @@
    "valid_from": "2026-11-03",
    "valid_to": "2027-01-31",
    "url": "https://www.vib.com.vn/vn/promotion/details/uu-dai-giam-gia-khi-mua-sam-tai-dien-may-xanh-cung-the-vib-visa",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-c35c820042",
@@ -88,7 +88,7 @@
    "valid_from": "2026-11-01",
    "valid_to": "2027-01-31",
    "url": "https://www.vib.com.vn/vn/promotion/details/hoan-den-500000-vnd-khi-dat-ve-tai-vietnam-airlines-cung-the-vib-visa",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-ff546b26eb",
@@ -106,7 +106,7 @@
    "valid_from": "2026-10-16",
    "valid_to": "2027-01-31",
    "url": "https://www.vib.com.vn/vn/promotion/details/uu-dai-dat-ve-may-bay-khach-san-tren-myvib",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-ef0d181168",
@@ -122,7 +122,7 @@
    "valid_from": "2026-08-10",
    "valid_to": "2027-02-09",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/health-and-beauty/mua-sam-tha-ga-tai-moi-cosmetics-cung-the-tin-dung-vpbank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-942bd6eeeb",
@@ -138,7 +138,7 @@
    "valid_from": "2026-05-28",
    "valid_to": "2027-02-25",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/gioi-thieu-mo-the-nhan-ngay-uu-dai",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-3349fc3617",
@@ -154,7 +154,7 @@
    "valid_from": "2027-01-02",
    "valid_to": "2027-02-28",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/san-deal-2-ve-cgvlotte-cinema-chi-95000-dong",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-386e8a055c",
@@ -170,7 +170,7 @@
    "valid_from": "2027-01-01",
    "valid_to": "2027-02-28",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/cham-the-hdbank-tang-e-voucher-giam-den-300k-tai-shopee",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-396c8a8802",
@@ -188,7 +188,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-02-28",
    "url": "https://www.vib.com.vn/vn/promotion/details/chi-tieu-the-tin-dung-vib-tang-voucher-den-1-000-000-vnd",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-852031a254",
@@ -206,7 +206,7 @@
    "valid_from": "2026-12-23",
    "valid_to": "2027-02-28",
    "url": "https://www.vib.com.vn/vn/promotion/details/giam-100k-tiktok-shop-the-vib",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-ec09c4b971",
@@ -224,7 +224,7 @@
    "valid_from": "2026-11-02",
    "valid_to": "2027-02-28",
    "url": "https://www.vib.com.vn/vn/promotion/details/sieu-tiec-dang-gia-mua-sam-gia-tot-voi-the-vib",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-118b3c05e1",
@@ -242,7 +242,7 @@
    "valid_from": "2026-09-18",
    "valid_to": "2027-02-28",
    "url": "https://www.vib.com.vn/vn/promotion/details/giao-dich-quoc-te-0-phi-voi-the-vib",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-8207f8fe48",
@@ -258,7 +258,7 @@
    "valid_from": "2026-12-20",
    "valid_to": "2027-02-28",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/other/kham-pha-hanh-trinh-tron-ven-cung-sun-holidays-giam-den-500000-vnd-khi-thanh-toan-bang-the-tin-dung-vpbank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-575cf8a0be",
@@ -274,7 +274,7 @@
    "valid_from": "2026-12-11",
    "valid_to": "2027-02-28",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/shopping/nha-moi-thong-minh-nhan-ngay-uu-dai-den-37-tai-samsungcom-cung-the-tin-dung-vpbank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-57ddaf039a",
@@ -290,7 +290,7 @@
    "valid_from": "2026-06-01",
    "valid_to": "2027-02-28",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/shopping/sieu-hoi-mua-sam-online-san-deal-giam-den-2000000-vnd-tra-gop-0-cung-the-tin-dung-vpbank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-5dfd7d1b91",
@@ -306,7 +306,7 @@
    "valid_from": "2026-09-07",
    "valid_to": "2027-02-28",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/shopping/giam-them-den-2000000-dong-khi-chi-tieu-tai-lazada-bang-the-tin-dung-vpbank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-7159cd1106",
@@ -322,7 +322,7 @@
    "valid_from": "2026-10-01",
    "valid_to": "2027-03-13",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/shopping/giam-den-10-cac-chuyen-bay-quoc-te-tai-emirates-cung-the-tin-dung-vpbank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-862e975d1b",
@@ -338,7 +338,7 @@
    "valid_from": "2027-01-01",
    "valid_to": "2027-03-31",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/deal-sieu-dinh-the-hdbank-tra-gop-sieu-muot",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-1dbedfe403",
@@ -354,7 +354,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-khi-dat-ve-may-bay-tren-traveloka-bang-the-tin-dung-techcombank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-dc783317af",
@@ -370,7 +370,7 @@
    "valid_from": "2026-04-24",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-cung-the-techcombank-cho-mua-sam-an-uong-tai-nhat-ban",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-c64e624ee4",
@@ -386,7 +386,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-khi-tra-gop-tai-cellphones-bang-the-tin-dung-techcombank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-fb621402bc",
@@ -402,7 +402,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-khi-tra-gop-tai-fpt-shop-va-fstudio-bang-the-tin-dung-techcombank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-debf0eb81a",
@@ -418,7 +418,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-700k-khi-tra-gop-tren-shopee-bang-the-tin-dung-techcombank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-bc35cb4c85",
@@ -434,7 +434,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-khi-tra-gop-tai-dien-may-cho-lon-bang-the-tin-dung-techcombank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-43b73370e7",
@@ -450,7 +450,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-moi-tai-khoan-mua-sam-hoan-diem-thuong",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-9b5687172f",
@@ -466,7 +466,7 @@
    "valid_from": "2026-12-31",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-khi-chuyen-doi-tra-gop-bang-the-tin-dung-techcombank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-833056887c",
@@ -482,7 +482,7 @@
    "valid_from": "2026-12-09",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-tai-trip-danh-cho-chu-the-visa-techcombank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-c5677a1f90",
@@ -498,7 +498,7 @@
    "valid_from": "2026-11-08",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-danh-cho-chu-the-techcombank-khi-thanh-toan-tai-nha-hang-nikusho-va-ushinokura",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-78cfed3c61",
@@ -514,7 +514,7 @@
    "valid_from": "2026-10-23",
    "valid_to": "2027-03-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-danh-cho-chu-the-visa-techcombank-khi-chi-tieu-dat-phong-khach-san-tai-agoda",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-8604e48ae6",
@@ -530,7 +530,7 @@
    "valid_from": "2026-06-25",
    "valid_to": "2027-03-31",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/other/uu-dai-smcc-2026",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-285c495546",
@@ -546,7 +546,7 @@
    "valid_from": "2026-01-01",
    "valid_to": "2027-03-31",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/travel/nang-tam-trai-nghiem-tron-ven-moi-hanh-trinh-cung-the-tin-dung-vpbank",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-ab5f2dad4c",
@@ -562,7 +562,7 @@
    "valid_from": "2026-07-23",
    "valid_to": "2027-05-07",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-giam-gia-cho-chu-the-techcombank-khi-mua-hang-tai-galle-watch",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-dc4aebcbf7",
@@ -580,7 +580,7 @@
    "valid_from": "2026-12-02",
    "valid_to": "2027-05-30",
    "url": "https://www.vib.com.vn/vn/promotion/details/uu-dai-myvib-khach-hang-moi-hoan-thanh-nhiem-vu-nhan-thuong-sieu-qua-dac-biet",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-21d513ef1b",
@@ -596,7 +596,7 @@
    "valid_from": "2025-06-20",
    "valid_to": "2027-06-20",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/travel/bay-hotel-2025",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-c1a3c806be",
@@ -612,7 +612,7 @@
    "valid_from": "2026-12-01",
    "valid_to": "2027-06-30",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/shopping/giam-them-270000-vnd-cho-chu-the-tin-dung-vpbank-tai-dien-may-cho-lon",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-358e0a0f40",
@@ -628,7 +628,7 @@
    "valid_from": "2026-05-06",
    "valid_to": "2027-11-15",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-cung-the-techcombank-cho-mua-sam-an-uong-tai-singapore",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-b523d991f0",
@@ -644,7 +644,7 @@
    "valid_from": null,
    "valid_to": "2027-12-31",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/giam-den-30-tai-almanity-hoi-an-resort-spa",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-cc4eadff67",
@@ -660,7 +660,7 @@
    "valid_from": null,
    "valid_to": "2027-12-31",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/giam-10-phi-san-tai-cua-lo-golf-resort",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-b98eb722f9",
@@ -676,7 +676,7 @@
    "valid_from": null,
    "valid_to": "2027-12-31",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/he-thong-le-monde-steak-giam-100000d-cho-hoa-don-tu-500000d",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-58cead7695",
@@ -692,7 +692,7 @@
    "valid_from": null,
    "valid_to": "2027-12-31",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/he-thong-ssamjang-giam-100000d-cho-hoa-don-tu-500000d",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-0cbf195089",
@@ -708,7 +708,7 @@
    "valid_from": null,
    "valid_to": "2027-12-31",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/he-thong-yakimono-giam-100000d-cho-hoa-don-tu-500000d",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "techcombank-fb5d41d0b3",
@@ -724,7 +724,7 @@
    "valid_from": "2026-04-24",
    "valid_to": "2027-12-31",
    "url": "https://techcombank.com/khach-hang-ca-nhan/uu-dai/uu-dai-tai-thai-lan-cho-di-chuyen-spa-an-uong-bang-the-techcombank-visa",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vib-b3d8ca52f3",
@@ -742,7 +742,7 @@
    "valid_from": "2025-12-31",
    "valid_to": "2027-12-31",
    "url": "https://www.vib.com.vn/vn/promotion/details/mien-phi-thuong-nien-nam-tiep-theo-danh-cho-the-tin-dung-vib",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "vpbank-e0603bad98",
@@ -758,7 +758,7 @@
    "valid_from": "2026-01-08",
    "valid_to": "2027-12-31",
    "url": "https://www.vpbank.com.vn/uu-dai/retail/for-cardholder-promotion-category/shopping/bat-mode-xe-dich-toi-uu-trai-nghiem-cham-the-vpbank-visa-giam-toi-20",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-7db69fdf9c",
@@ -774,7 +774,7 @@
    "valid_from": null,
    "valid_to": "2029-08-30",
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/giam-den-30-tai-furama-resort-villas-danang",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-f8ff1065a5",
@@ -790,7 +790,7 @@
    "valid_from": null,
    "valid_to": null,
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/tra-gop-0-lai-suat",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "hdbank-8e71908400",
@@ -806,7 +806,7 @@
    "valid_from": null,
    "valid_to": null,
    "url": "https://hdbank.com.vn/vi/personal/promotion/detail/the/giam-truc-tiep-15-tai-lalya-ninh-van-bay",
-   "fetched_at": "2027-01-01T10:40:07+07:00"
+   "fetched_at": "2027-01-02T10:14:56+07:00"
   },
   {
    "id": "mbbank-95787dfcd3",
